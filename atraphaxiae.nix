@@ -72,6 +72,7 @@
 			btop
 			flameshot
 			# ltspice
+			ntfs3g
 			pince
 			proton-vpn
 			proton-authenticator
