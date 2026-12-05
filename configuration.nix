@@ -79,7 +79,7 @@
 			enable = true;
 			pulse.enable = true;
 		};
-		xserver = {
+		xsenhrver = {
 			enable = true;
 			displayManager.startx.enable = true;
 			xkb.layout = "us";
@@ -90,6 +90,14 @@
 		nm-applet.enable = true;
 		dconf.enable = true;
 		gnupg.agent.enable = true;
+		nh = {
+			enable = true;
+			clean = {
+				enable = true;
+				extraArgs = "--keep-since 7d --keep 10";
+			};
+			flake = "/home/atraphaxiae/Projects/repo/atraphaxiae/atraphaxiae-nixos";
+		};
 		steam = {
 			enable = true;
 			extraCompatPackages = [ pkgs.proton-ge-bin pkgs.dwproton-bin ];
