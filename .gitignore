@@ -31,3 +31,6 @@
 !/dotfiles/bg.png
 !/dotfiles/retroarch/
 !/dotfiles/retroarch/retroarch.cfg
+
+!/packages/
+!/packages/sacd-extract.nix

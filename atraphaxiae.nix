@@ -28,6 +28,7 @@
 			audacity
 			musescore
 			dr14_tmeter
+			(pkgs.callPackage ./packages/sacd-extract.nix {})
 
 			# coding
 			gdb
