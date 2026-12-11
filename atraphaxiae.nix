@@ -19,7 +19,6 @@
 			# audio
 			ffmpeg_7-full
 			flacon
-			sacd
 			kid3-qt
 			rsgain
 			ardour
