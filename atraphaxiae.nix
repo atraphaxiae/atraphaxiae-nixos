@@ -87,7 +87,7 @@
 			".fehbg".source = ./dotfiles/.fehbg;
 			".xinitrc".source = ./dotfiles/.xinitrc;
 			"bg.png".source = ./dotfiles/bg.png;
-			"Music".source = config.lib.file.mkOutOfStoreSymlink "/archive/Music";
+			"Music".source = config.lib.file.mkOutOfStoreSymlink "/extra/Music";
 		};
 	};
 

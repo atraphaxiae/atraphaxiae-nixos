@@ -19,8 +19,8 @@
 		options = [ "fmask=0077" "dmask=0077" ];
 	};
 
-	fileSystems."/archive" = {
-		device = "/dev/disk/by-label/archive";
+	fileSystems."/extra" = {
+		device = "/dev/disk/by-label/extra";
 		fsType = "ext4";
 		options = [ "nofail" ];
 	};
