@@ -11,11 +11,17 @@
 			systemd-boot.enable = true;
 			efi.canTouchEfiVariables = true;
 		};
+		supportedFilesystems = [ "zfs" ];
+		zfs = {
+			forceImportRoot = false;
+			devNodes = "/dev/disk/by-id";
+		};
 	};
 
 	nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
 	networking = {
+		hostId = "b68ce5d9";
 		hostName = "atraphaxiae-nixos";
 		nameservers = [ "1.1.1.1" "1.0.0.1" ];
 		networkmanager = {
@@ -83,6 +89,10 @@
 			enable = true;
 			displayManager.startx.enable = true;
 			xkb.layout = "us";
+		};
+		zfs = {
+			autoScrub.enable = true;
+			trim.enable = true;
 		};
 	};
 
